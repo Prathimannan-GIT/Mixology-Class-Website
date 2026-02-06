@@ -17,7 +17,6 @@ document.addEventListener('alpine:init', () => {
             { name: 'Events', url: 'events.html' },
             { name: 'Recipes', url: 'recipes.html' },
             { name: 'Pricing', url: 'pricing.html' },
-            { name: 'How It Works', url: 'how-it-works.html' },
             { name: 'About', url: 'about.html' },
             { name: 'Contact', url: 'contact.html' },
             { name: 'Dashboard', url: 'dashboard.html' }
@@ -50,14 +49,13 @@ function initNav() {
             </a>
 
             <!-- Desktop Menu -->
-            <div class="hidden xl:flex items-center gap-4 whitespace-nowrap">
+            <div class="hidden lg:flex items-center gap-4 whitespace-nowrap">
                 <a href="index.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary transition-colors py-2">Home</a>
                 <a href="home2.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary transition-colors py-2">Home 2</a>
                 <a href="classes.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary transition-colors py-2">Classes</a>
                 <a href="events.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary py-2">Events</a>
                 <a href="recipes.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary py-2">Recipes</a>
                 <a href="pricing.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary py-2">Pricing</a>
-                <a href="how-it-works.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary py-2">How It Works</a>
                 <a href="about.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary py-2">About</a>
                 <a href="contact.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary transition-colors py-2">Contact</a>
                 <a href="dashboard.html" class="nav-link text-xs xl:text-sm font-medium hover:text-primary transition-colors py-2">Dashboard</a>
@@ -79,7 +77,7 @@ function initNav() {
             </div>
 
             <!-- Mobile Menu Button -->
-            <div class="xl:hidden flex items-center gap-4">
+            <div class="lg:hidden flex items-center gap-4">
                  <button @click="toggleDarkMode()" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
                     <i data-lucide="moon" x-show="!darkMode" class="w-5 h-5"></i>
                     <i data-lucide="sun" x-show="darkMode" class="w-5 h-5"></i>
@@ -98,7 +96,7 @@ function initNav() {
              x-transition:leave="transition ease-in duration-300 transform"
              x-transition:leave-start="translate-x-0"
              x-transition:leave-end="-translate-x-full"
-             class="fixed inset-0 z-[60] xl:hidden"
+             class="fixed inset-0 z-[60] lg:hidden"
              style="display: none;">
             
             <div class="fixed inset-0 bg-black/50" @click="mobileMenuOpen = false"></div>
@@ -194,7 +192,6 @@ function initFooter() {
                     <h4 class="text-slate-900 dark:text-white font-bold mb-6 text-sm uppercase tracking-widest">Resources</h4>
                     <ul class="space-y-4">
                         <li><a href="pricing.html" class="text-slate-500 hover:text-primary transition-colors text-sm">Pricing & Packages</a></li>
-                        <li><a href="how-it-works.html" class="text-slate-500 hover:text-primary transition-colors text-sm">How It Works</a></li>
                         <li><a href="about.html" class="text-slate-500 hover:text-primary transition-colors text-sm">Our Story</a></li>
                         <li><a href="contact.html" class="text-slate-500 hover:text-primary transition-colors text-sm">Contact Support</a></li>
                         <li><a href="dashboard.html" class="text-slate-500 hover:text-primary transition-colors text-sm">User Dashboard</a></li>
@@ -202,12 +199,12 @@ function initFooter() {
                 </div>
 
                 <!-- Newsletter -->
-                <div>
+                <div class="w-full max-w-sm">
                     <h4 class="text-slate-900 dark:text-white font-bold mb-6">Ready to Shake?</h4>
                     <p class="text-sm text-slate-500 mb-4">Subscribe for exclusive recipes and event early-access.</p>
-                    <div class="flex gap-2">
-                        <input type="email" placeholder="Email" class="flex-1 px-4 py-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-primary outline-none transition-all">
-                        <button class="bg-primary hover:bg-primary-dark text-white px-4 py-2 rounded-lg font-bold transition-colors">Join</button>
+                    <div class="flex flex-col sm:flex-row gap-2 w-full">
+                        <input type="email" placeholder="Email" class="flex-1 px-4 py-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-primary outline-none transition-all min-w-0">
+                        <button class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-lg font-bold transition-colors whitespace-nowrap flex-shrink-0">Join</button>
                     </div>
                 </div>
             </div>
